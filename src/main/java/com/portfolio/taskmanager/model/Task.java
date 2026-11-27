@@ -24,6 +24,12 @@ public class Task {
 
     private LocalDate dueDate;
 
+    @Column(length = 120)
+    private String project;
+
+    @Column(length = 120)
+    private String assignee;
+
     @Column(updatable = false)
     private LocalDateTime createdAt;
 
@@ -59,6 +65,12 @@ public class Task {
 
     public LocalDate getDueDate() { return dueDate; }
     public void setDueDate(LocalDate dueDate) { this.dueDate = dueDate; }
+
+    public String getProject() { return project; }
+    public void setProject(String project) { this.project = project; }
+
+    public String getAssignee() { return assignee; }
+    public void setAssignee(String assignee) { this.assignee = assignee; }
 
     public LocalDateTime getCreatedAt() { return createdAt; }
     public LocalDateTime getUpdatedAt() { return updatedAt; }
